@@ -1,6 +1,6 @@
-Employee Management System
-
-
+====================================================
+            EMPLOYEE MANAGEMENT SYSTEM
+====================================================
 PROJECT OVERVIEW
 ----------------
 Employee Management System is a console-based application
