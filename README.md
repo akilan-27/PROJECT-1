@@ -1,6 +1,5 @@
-====================================================
-            EMPLOYEE MANAGEMENT SYSTEM
-====================================================
+  EMPLOYEE MANAGEMENT SYSTEM
+
 
 PROJECT OVERVIEW
 ----------------
