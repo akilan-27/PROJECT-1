@@ -1,4 +1,4 @@
-###EMPLOYEE MANAGEMENT SYSTEM###
+Employee Management System
 
 
 PROJECT OVERVIEW
